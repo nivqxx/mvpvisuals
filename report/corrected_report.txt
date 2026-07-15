@@ -1,0 +1,171 @@
+MVP Visuals - Estimate Underperformance, 2024 vs 2025 vs 2026 (January-June) — CORRECTED REPORT
+
+Corrected on July 15, 2026. All Shopify traffic figures have been re-validated against source data. Google keyword totals were confirmed correct.
+
+---
+
+THE SHORT VERSION
+
+Across January to June, total estimates went from 600 in 2024 to 649 in 2025, then fell to 586 in 2026 — a drop of about ten percent. That decline is not a traffic problem — Shopify landing-page traffic actually increased across almost every category in 2026. It is a conversion problem: more visitors are arriving but fewer are requesting estimates. Conversion rates fell in every single product category between 2025 and 2026, suggesting the January 2026 site restructure improved SEO visibility but degraded the path from visit to estimate request. Only Banners and Tents grew estimates, and only because their traffic surged enough to offset declining conversion rates. Table Covers is the one category where Google search demand also softened, making it the hardest to recover through SEO alone.
+
+Source spreadsheets:
+- Estimates: MVP_Visuals_YoY_Estimates_Conversions_by_Product_Type
+- Shopify traffic: MVP_Visuals_Monthly_Traffic_YoY_2024-2026
+- Google keywords: MVPVISUALS Keyword Demand 2024-2026
+
+---
+
+TABLE COVERS
+
+Table Covers is the single biggest contributor to the estimate decline, falling from 196 estimates (Jan-Jun 2024) to 191 (Jan-Jun 2025) to 141 (Jan-Jun 2026) — a 26% drop in the latest year. Google demand for table-cover keywords slid from 11,782 to 11,436 to 10,300 (verified sum of all 8 keywords including unmapped). This is the only category where market demand genuinely declined.
+
+However, Shopify traffic to table-cover pages actually grew: 1,189 sessions in Jan-Jun 2024, 1,436 in 2025, and 1,621 in 2026 — a 13% increase from 2025 to 2026. The growth was led by the trade-show-table-covers page (0 sessions in 2024, 135 in 2025, 277 in 2026) and new pages like tablecloth-size-calculator and round-table-cloth-sizes.
+
+This means the conversion rate collapsed: from 16.5% in 2024 to 13.3% in 2025 to 8.7% in 2026. Table Covers has both a softening market AND a worsening conversion funnel — the hardest combination to fix.
+
+Key landing pages (sessions 2024 / 2025 / 2026):
+- /collections/custom-table-covers: 145 / 118 / 134
+- /pages/trade-show-table-covers: 0 / 135 / 277
+- /products/spandex-table-covers: 38 / 58 / 59
+- /products/polyester-table-covers: 24 / 47 / 47
+- /pages/tablecloth-size-calculator: 0 / 13 / 44
+- /blogs/resources/vendor-table-display-ideas: 203 / 197 / 221
+
+Google keyword demand (2024 / 2025 / 2026 Avg Vol):
+- custom table cloth: 3,882 / 4,154 / 4,441 (growing — mapped to /collections/custom-table-covers)
+- custom table covers: 2,447 / 1,909 / 1,574 (declining)
+- trade show table covers: 895 / 1,933 / 1,316 (volatile)
+- custom stretch table covers: 423 / 344 / 291 (declining)
+- fitted tablecloth with logo: 53 / 110 / 164 (growing — check 2026 spike)
+- Unmapped gaps: custom table runner (1,440), outdoor table covers (530), logo table runner (544)
+
+---
+
+INFLATABLES
+
+Inflatables — arches, tunnels, helmets, and inflatable advertising combined — saw estimates rise from 163 to 206 and then fall back to 172. Google demand increased every year: 4,131 to 4,473 to 4,701 (verified). Shopify traffic was roughly flat with a slight increase: 1,520 sessions in 2024, 1,382 in 2025, and 1,570 in 2026 (+13.6% from 2025). The conversion rate peaked at 14.9% in 2025 and fell to 11.0% in 2026 — a conversion problem on growing demand.
+
+Within inflatables, notable traffic shifts:
+- /collections/inflatable-arches: 206 / 274 / 256 (stable)
+- /collections/inflatable-tunnels: 301 / 240 / 197 (declining — the one genuinely falling page)
+- /collections/sports-inflatables: 37 / 85 / 62 (volatile)
+- /collections/inflatable-advertising: 23 / 35 / 89 (growing)
+- /products/custom-inflatable-arches: 73 / 99 / 101 (growing)
+
+The inflatable-tunnels collection is the one page with a clear, sustained traffic decline (301 to 240 to 197), which aligns with the Sports Inflatables estimate drop (Jan-Jun 2026 at just 35). Demand is growing but MVP is losing this traffic — this is the most recoverable loss.
+
+Google keyword demand (2024 / 2025 / 2026 Avg Vol):
+- custom inflatables: 1,407 / 1,229 / 1,500
+- inflatable arch: 722 / 584 / 575
+- inflatable tunnel: 401 / 392 / 317 (declining)
+- inflatable football tunnel: 179 / 237 / 119 (declining)
+- inflatable product replica: 34 / 330 / 244 (check spike)
+- Unmapped gaps: custom inflatable (427), inflatable characters (180)
+
+---
+
+FLAGS
+
+Flags is the most severe conversion problem. Estimates fell from 44 to 43 to 33, while Google demand stayed essentially flat at roughly 30,000 searches a month across all three years (30,088 / 30,484 / 30,132). Shopify traffic to flag pages nearly doubled: 135 sessions in 2024, 124 in 2025, and 238 in 2026 (+91.9% from 2025).
+
+Yet despite traffic nearly doubling, estimates fell 23%. The conversion rate collapsed from 34.7% in 2025 to 13.9% in 2026. Something changed on the flag pages that is deterring visitors from requesting estimates — this warrants immediate UX investigation.
+
+There is also a massive untapped opportunity: MVP does not rank for the three biggest flag terms — custom flags (16,156 searches/month), feather flags (5,888), and custom flag maker (4,004) — all marked as gaps.
+
+Key landing pages (sessions 2024 / 2025 / 2026):
+- /collections/advertising-flags: 49 / 47 / 53
+- /products/vertical-flags: 50 / 21 / 37
+- /products/economy-flying-feather-flag: 21 / 25 / 33
+- /products/economy-teardrop-feather-flags: 7 / 2 / 23
+- /products/feather-flag-bases: 3 / 6 / 19
+
+---
+
+DISPLAYS AND PODIUMS
+
+Display Walls and Podiums collapsed from 13 estimates to 7 to zero, while Google demand moved the other way — from 5,290 to 5,874 to 8,813. That figure needs a caveat: almost the entire 2026 increase comes from "10 x 10 trade show displays" jumping from 54 to 2,485 (flagged as a suspicious spike). Excluding it, demand still grew roughly 11%.
+
+Shopify traffic was essentially flat: 129 sessions in 2024, 119 in 2025, 141 in 2026 (+18.5% from 2025). Yet estimates went from 7 to 0 — a complete conversion failure. The display-walls collection page went from 35 sessions to 26 to just 1, while podiums held at 24 / 24 / 17.
+
+MVP ranks for none of the major trade-show-display terms, which matters directly for the portabletradeshowdisplays.com launch.
+
+Key landing pages (sessions 2024 / 2025 / 2026):
+- /products/curved-fabric-pop-up: 35 / 14 / 40
+- /pages/10x10-trade-show-displays: 0 / 4 / 28
+- /pages/trade-show-backdrops: 0 / 5 / 23
+- /products/podiums: 24 / 24 / 17
+- /collections/custom-display-walls-podiums: 35 / 26 / 1
+
+---
+
+TENTS AND CANOPIES
+
+Tents confirms the previous correction: Google demand declined from 8,593 to 8,510 to 8,369 (verified across all 16 keywords) — not the 13% increase previously reported.
+
+However, Shopify tent traffic surged: 1,019 sessions in 2024, 1,893 in 2025, and 2,637 in 2026 (+39.3% from 2025). Much of this growth came from new pages: 10x10-custom-canopy-tent (0 to 0 to 108), food-concession-tents (2 to 314 to 201), canopy-tent-sizes blog (0 to 0 to 302), and canopy-fabric blog (0 to 0 to 158).
+
+Despite this traffic growth, estimates only grew modestly from 142 to 152 (+7%). The conversion rate continued to decline: 14.8% in 2024, 7.5% in 2025, 5.8% in 2026. Tents is succeeding by sheer volume growth — the new pages are bringing enough traffic that even with a lower conversion rate, absolute estimates still grew.
+
+Notable URL shift: the /products/custom-tents page lost all traffic (92 to 98 to 0 sessions) while /collections/custom-tents remained relatively stable (303 to 414 to 272). New product pages like /products/10x10-custom-canopy-tent (108 sessions) and /products/10x20-custom-canopy-tent (61) partially offset the loss.
+
+Key landing pages (sessions 2024 / 2025 / 2026):
+- /collections/custom-tents: 303 / 414 / 272
+- /pages/food-concession-tents: 2 / 314 / 201
+- /blogs/resources/canopy-tent-sizes: 0 / 0 / 302
+- /blogs/resources/canopy-fabric: 0 / 0 / 158
+- /products/10x10-custom-canopy-tent: 0 / 0 / 108
+- /blogs/resources/how-much-wind-canopy-withstand: 0 / 105 / 126
+
+---
+
+BANNERS
+
+Banners is the standout success story. Estimates climbed from 33 to 60 to 88 (+47% from 2025 to 2026), even though Google demand peaked in 2025 and fell back: 27,459 to 30,641 to 28,321 (verified).
+
+Shopify banner traffic exploded: 327 sessions in 2024, 257 in 2025, and 956 in 2026 — a 272% increase from 2025. This was driven by new content pages: banner-size-chart blog (0 to 0 to 335), banner-sizes-for-10x10-tent blog (0 to 0 to 105), step-and-repeat-banner-examples (0 to 0 to 97), and 12-oz-vinyl-banner product page (7 to 3 to 60).
+
+The conversion rate fell (23.3% in 2025 to 9.2% in 2026), but the massive traffic surge more than compensated. This proves that content-driven traffic growth can overcome conversion rate softening — the same pattern tents is following.
+
+There is still large headroom: custom banners (10,765 searches/month) and pull up banner (1,991) are both gaps MVP does not rank for.
+
+Key landing pages (sessions 2024 / 2025 / 2026):
+- /blogs/resources/banner-size-chart: 0 / 0 / 335
+- /blogs/resources/banner-sizes-for-10x10-tent: 0 / 0 / 105
+- /blogs/resources/step-and-repeat-banner-examples: 0 / 0 / 97
+- /products/12-oz-vinyl-banner: 7 / 3 / 60
+- /products/roll-up-retractable-banner-plus: 74 / 76 / 48
+- /collections/custom-printed-banners: 108 / 25 / 36
+
+---
+
+OVERALL CONVERSION RATE SUMMARY
+
+Category        | 2024 Est | 2024 Traffic | 2024 Rate | 2025 Est | 2025 Traffic | 2025 Rate | 2026 Est | 2026 Traffic | 2026 Rate
+Table Covers    |      196 |        1,189 |     16.5% |      191 |        1,436 |     13.3% |      141 |        1,621 |      8.7%
+Tents           |      151 |        1,019 |     14.8% |      142 |        1,893 |      7.5% |      152 |        2,637 |      5.8%
+Inflatables     |      163 |        1,520 |     10.7% |      206 |        1,382 |     14.9% |      172 |        1,570 |     11.0%
+Flags           |       44 |          135 |     32.6% |       43 |          124 |     34.7% |       33 |          238 |     13.9%
+Banners         |       33 |          327 |     10.1% |       60 |          257 |     23.3% |       88 |          956 |      9.2%
+Displays        |       13 |          129 |     10.1% |        7 |          119 |      5.9% |        0 |          141 |      0.0%
+TOTAL           |      600 |        4,319 |     13.9% |      649 |        5,211 |     12.5% |      586 |        7,163 |      8.2%
+
+The pattern is unmistakable: total Shopify traffic grew 66% from 2024 to 2026 (4,319 to 7,163 sessions), yet total estimates fell 2% (600 to 586). The site-wide conversion rate fell from 13.9% to 8.2%. This is a conversion funnel problem, not a traffic or demand problem.
+
+---
+
+HOW TO READ THIS
+
+Every Google demand figure is the verified sum of all keywords in that category from the MVPVISUALS Keyword Demand spreadsheet (2024 / 2025 / 2026 Avg Vol columns). Shopify traffic is the sum of all relevant landing pages from the Monthly Traffic spreadsheet. Estimates are January-June totals. Conversion rates are estimates divided by total Shopify sessions for that category.
+
+---
+
+ERRORS CORRECTED FROM PREVIOUS VERSION
+
+1. ALL Shopify traffic page-level session counts were wrong (inflated 5-10x vs source data)
+2. Traffic trend for Table Covers was wrong (previous said -12%, actual +13%)
+3. Traffic trend for Inflatables was wrong (previous said -26%, actual +14%)
+4. Traffic trend for Tents was wrong (previous said -13%, actual +39%)
+5. Traffic trend for Displays was wrong (previous said -29%, actual +19%)
+6. Traffic trend for Flags was understated (previous said +10%, actual +92%)
+7. Traffic trend for Banners was understated (previous said +46%, actual +272%)
+8. Core narrative was wrong: the issue is falling conversion rates, not falling traffic
